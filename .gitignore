@@ -1,0 +1,37 @@
+# Database (contains user data)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# User uploaded files
+uploads/
+
+# Secrets
+backend/.env
+.env
+.env.local
+.env.*.local
+
+# Rust build artifacts
+backend/target/
+
+# Node / SvelteKit
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+frontend/.env.local
+
+# External reference project (not part of this codebase)
+taskcafe/
+
+# Claude Code internal files
+.claude/
+
+# Browser console exports / logs
+console-export-*.txt
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
